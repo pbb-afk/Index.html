@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TETEP STORE</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1d4ed8);
+    color:white;
+    text-align:center;
+}
+
+header{
+    padding:40px 20px;
+}
+
+header h1{
+    color:#00e5ff;
+    font-size:45px;
+    text-shadow:0 0 15px #00e5ff;
+}
+
+header p{
+    color:#ddd;
+    margin-top:10px;
+}
+
+.container{
+    width:90%;
+    max-width:600px;
+    margin:auto;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    margin:20px 0;
+    border-radius:15px;
+    box-shadow:0 0 15px rgba(0,229,255,.3);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px #00e5ff;
+}
+
+button{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#00e5ff;
+    color:black;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#00bcd4;
+}
+
+footer{
+    margin-top:40px;
+    background:#111827;
+    padding:20px;
+    color:#bbb;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🛒 TETEP STORE</h1>
+<p>Trusted Jual Beli & Joki Blox Fruits</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>🛒 Buy Akun Blox Fruits</h2><br>
+<button onclick="buka('https://wa.me/6281545554627')">
+Beli Sekarang
+</button>
+</div>
+
+<div class="card">
+<h2>⚡ Joki Akun Blox Fruits</h2><br>
+<button onclick="buka('https://wa.me/628971359332')">
+Hubungi Admin
+</button>
+</div>
+
+<div class="card">
+<h2>🍎 Buy Fruits</h2><br>
+<button onclick="buka('https://wa.me/6281545554627')">
+Beli Fruits
+</button>
+</div>
+
+<div class="card">
+<h2>👥 JB Blox Fruits</h2><br>
+<button onclick="buka('https://chat.whatsapp.com/LTp1bwYElBbJSG10Y4vOOr?s=cl&p=a&mlu=2&amv=3')">
+Gabung Grup
+</button>
+</div>
+
+<div class="card">
+<h2>⭐ Saluran Testimoni</h2><br>
+<button onclick="buka('https://whatsapp.com/channel/0029Vb7gOM97oQhhJhfYJ41d')">
+Lihat Testimoni
+</button>
+</div>
+
+</div>
+
+<footer>
+© 2026 <b>TETEP STORE</b><br>
+Aman • Cepat • Terpercaya
+</footer>
+
+<script>
+function buka(link){
+    window.open(link, "_blank");
+}
+</script>
+
+</body>
+</html>
